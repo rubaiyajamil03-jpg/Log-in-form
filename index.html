@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+     <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+          *{
+            font-family: 'Times New Roman', Times, serif;
+            align-content: center;
+            text-align: center;
+          }
+          body{
+            background-color: #8fd5d5;
+          }
+          .card{
+            height:530px;
+            width: 370px;
+            background-color: white;
+            justify-self: center;
+          }
+          hr{
+            width: 280px;
+          }
+          #name{
+            border: none;
+          }
+          #key{
+            border: none;
+          }
+          h4{
+            text-align: inherit;
+          }
+          p{
+            margin-left: 170px;
+          }
+          button{
+            height: 35px;
+            width: 280px;
+            border-radius: 18px;
+            border: none;
+            background-color: plum;
+            color: white;
+            cursor: pointer;
+          }
+          .social-icons{
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            justify-content: center;
+          }
+         .social-icons a {
+             width: 35px;
+             height: 35px;
+             border-radius: 50%;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             color: white;
+             text-decoration: none;
+         }
+
+         .social-icons a:nth-child(1) {
+             background: #1877f2; /* Facebook */
+         }
+
+         .social-icons a:nth-child(2) {
+             background: #1da1f2; /* Twitter */
+         }
+
+         .social-icons a:nth-child(3) {
+             background: #ff4500; /* Google */
+         }
+    </style>
+</head>
+<body>
+     <h1>Login Form using HTML & CSS</h1>
+     <div class="card">
+        <h3>Login</h3>
+        <div>
+            <h4><label for="name">Username</label></h4>
+            <div><i class="fa-solid fa-user"></i><input type="name" name="name" id="name" placeholder="Type your username"></div>
+        </div>
+        <hr>
+        <div>
+            <h4><label for="password">Password</label></h4>
+            <div><i class="fa-solid fa-key"></i>&ThickSpace;<input type="passkey" name="key" id="key" placeholder="Type your password"></div>
+        </div>
+        <hr>
+        <div><p>Forget password?</p></div>
+        <div><button>Login</button></div>
+        <div><h4>Or Sign Up using</h4></div>
+        <div class="social-icons">
+            <a href="www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+            <a href="www.google.com"><i class="fa-brands fa-google"></i></a>
+        </div>
+        <div>
+            <h4>Or Sign Up using</h4>
+            <h3>SIGN UP</h3>
+        </div>
+     </div>
+</body>
+</html>
